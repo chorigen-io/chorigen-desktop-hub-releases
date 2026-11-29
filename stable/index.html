@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Chorigen Desktop Hub on the Stable channel.">
+<title>Chorigen Desktop Hub — Stable</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --hub-bg: #f5f7f9;
+  --hub-surface: #ffffff;
+  --hub-surface-2: #eef3f7;
+  --hub-border: #dde4ea;
+  --hub-text: #14202b;
+  --hub-text-muted: #4a5a68;
+  --hub-text-faint: #7a8894;
+  --hub-accent: #004a77;
+  --hub-accent-hover: #0d5e90;
+  --hub-accent-pressed: #003a5e;
+  --hub-on-accent: #ffffff;
+  --hub-success: #1d7a44;
+  --hub-warning: #8a6d1f;
+  --hub-danger: #b3261e;
+  --hub-danger-text: #b3261e;
+  --hub-online: #1d7a44;
+  --hub-offline: #8a6d1f;
+  --hub-band-info: #0b3a5c;
+  --hub-band-warn: #6b5416;
+  --hub-band-success: #1d4f33;
+  --hub-on-band: #ffffff;
+  --hub-signal-warn: #ffb84d;
+  --hub-signal-ok: #7ddca8;
+  --hub-toast-bg: #14202b;
+  --hub-toast-text: #ffffff;
+  --hub-badge-success: #1d7a44;
+  --hub-badge-warn: #8a6d1f;
+  --hub-badge-danger: #b3261e;
+  --hub-on-badge: #ffffff;
+  --hub-brand-fg: #004a77;
+  --hub-brand-ground: #ffffff;
+  --hub-brand-on-ground: #004a77;
+  --hub-overlay: rgba(15, 23, 42, 0.4);
+  --hub-shadow-rest: 0 1px 2px rgba(20, 32, 43, 0.05);
+  --hub-shadow-lift: 0 4px 14px rgba(20, 32, 43, 0.1);
+  --hub-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+  --hub-space-1: 4px;
+  --hub-space-2: 8px;
+  --hub-space-3: 12px;
+  --hub-space-4: 16px;
+  --hub-space-5: 20px;
+  --hub-space-6: 24px;
+  --hub-space-8: 32px;
+  --hub-radius-sm: 6px;
+  --hub-radius-ctl: 8px; 
+  --hub-radius: 10px; 
+  --hub-radius-lg: 14px;
+  --hub-radius-pill: 999px;
+  --hub-font:
+    'Archivo Variable', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  --hub-font-mono:
+    'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono',
+    monospace;
+  --hub-fs-xs: 12px;
+  --hub-fs-sm: 13px;
+  --hub-fs: 14px;
+  --hub-fs-lg: 16px;
+  --hub-fs-title: 20px;
+  --hub-fs-h1: 26px;
+  --hub-fs-2xl: 32px;
+  --hub-fw-normal: 400;
+  --hub-fw-medium: 500;
+  --hub-fw-semibold: 600;
+  --hub-fw-bold: 700;
+  --hub-fw-heavy: 800;
+  --hub-tracking-tight: -0.01em;
+  --hub-eyebrow-size: 11px;
+  --hub-eyebrow-tracking: 0.06em;
+  --hub-disabled: 0.5; 
+  --hub-focus-ring-color: #004a77;
+  --hub-focus-ring: 2px solid var(--hub-focus-ring-color);
+  --hub-focus-ring-offset: 2px;
+  --hub-dur-fast: 140ms;
+  --hub-dur-slide: 160ms;
+  --hub-dur-spin: 700ms;
+  --hub-spinner-size: 14px;
+  --hub-spinner-track: var(--hub-border);
+  --hub-spinner-head: currentColor;
+  --hub-navbar-h: 56px;
+  --hub-nav-tile: 72px;
+  --hub-nav-tile-rail: 44px;
+  --hub-nav-gutter: var(--hub-space-2);
+  --hub-sidebar-w: calc(var(--hub-nav-tile) + 2 * var(--hub-nav-gutter));
+  --hub-sidebar-rail-w: calc(var(--hub-nav-tile-rail) + 2 * var(--hub-nav-gutter));
+  --hub-bp-rail: 900px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hub-bg: #10161d;
+    --hub-surface: #171f28;
+    --hub-surface-2: #1d2732;
+    --hub-border: #26313d;
+    --hub-text: #e2eaf1;
+    --hub-text-muted: #9db0c0;
+    --hub-text-faint: #7d93a6;
+    --hub-accent: #1c72ab;
+    --hub-accent-hover: #2578b8;
+    --hub-accent-pressed: #175f8f;
+    --hub-success: #4cc27e;
+    --hub-warning: #ffb84d;
+    --hub-danger: #b3261e;
+    --hub-danger-text: #ff8a8a;
+    --hub-online: #4cc27e;
+    --hub-offline: #ffb84d;
+    --hub-band-info: #123f63;
+    --hub-band-warn: #52410f;
+    --hub-band-success: #1a4530;
+    --hub-toast-bg: #e2eaf1;
+    --hub-toast-text: #14202b;
+    --hub-brand-fg: #6fb2e3;
+    --hub-overlay: rgba(0, 0, 0, 0.6);
+    --hub-shadow-rest: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --hub-shadow-lift: 0 4px 14px rgba(0, 0, 0, 0.35);
+    --hub-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    --hub-focus-ring-color: #2f86c5;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--hub-bg);
+  color: var(--hub-text);
+  font-family: var(--hub-font);
+  font-size: var(--hub-fs-lg);
+  line-height: 1.55;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: var(--hub-space-8) var(--hub-space-4) var(--hub-space-8);
+}
+a { color: var(--hub-brand-fg); text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: var(--hub-focus-ring);
+  outline-offset: var(--hub-focus-ring-offset);
+  border-radius: var(--hub-radius-sm);
+}
+.product {
+  margin: 0;
+  color: var(--hub-text-muted);
+  font-size: var(--hub-fs);
+  font-weight: var(--hub-fw-semibold);
+}
+h1 {
+  margin: var(--hub-space-1) 0 var(--hub-space-4);
+  font-size: calc(var(--hub-fs-2xl) * 1.5);
+  font-weight: var(--hub-fw-heavy);
+  letter-spacing: var(--hub-tracking-tight);
+  line-height: 1.05;
+}
+.status {
+  margin: 0;
+  font-size: var(--hub-fs-title);
+  font-weight: var(--hub-fw-semibold);
+  letter-spacing: var(--hub-tracking-tight);
+  line-height: 1.3;
+}
+.dates { margin: var(--hub-space-1) 0 0; color: var(--hub-text-muted); font-size: var(--hub-fs); }
+.download {
+  margin: var(--hub-space-8) 0 var(--hub-space-6);
+  padding: var(--hub-space-6) var(--hub-space-5);
+  background: var(--hub-surface);
+  border: 1px solid var(--hub-border);
+  border-left: 3px solid var(--hub-accent);
+  border-radius: var(--hub-radius);
+  box-shadow: var(--hub-shadow-rest);
+}
+.button {
+  display: inline-block;
+  padding: var(--hub-space-3) var(--hub-space-5);
+  background: var(--hub-accent);
+  color: var(--hub-on-accent);
+  border-radius: var(--hub-radius-ctl);
+  font-weight: var(--hub-fw-semibold);
+  text-decoration: none;
+}
+.button:hover { background: var(--hub-accent-hover); color: var(--hub-on-accent); }
+.button:active { background: var(--hub-accent-pressed); }
+.file { margin: var(--hub-space-4) 0 0; overflow-wrap: anywhere; font-size: var(--hub-fs); }
+.file .size { color: var(--hub-text-muted); white-space: nowrap; }
+.digest { margin: var(--hub-space-2) 0 0; font-size: var(--hub-fs-sm); color: var(--hub-text-muted); }
+.digest code {
+  display: block;
+  margin-top: var(--hub-space-1);
+  font-family: var(--hub-font-mono);
+  font-size: var(--hub-fs-xs);
+  color: var(--hub-text);
+  overflow-wrap: anywhere;
+}
+.platforms { margin: 0; padding: 0; list-style: none; }
+.platforms li { padding: var(--hub-space-2) 0; border-top: 1px solid var(--hub-border); }
+.platforms li:last-child { border-bottom: 1px solid var(--hub-border); }
+.platforms .os { font-weight: var(--hub-fw-semibold); }
+.empty { margin: var(--hub-space-8) 0 var(--hub-space-6); color: var(--hub-text-muted); }
+.other { margin: var(--hub-space-6) 0 0; color: var(--hub-text-muted); }
+.other a { font-weight: var(--hub-fw-semibold); }
+</style>
+</head>
+<body>
+<main>
+<p class="product">Chorigen Desktop Hub</p>
+<h1>Stable</h1>
+<p class="status">No release yet.</p>
+<p class="empty">The first release appears here once a release candidate on Beta is approved.</p>
+<p class="other">Builds are published on Beta first. <a href="../beta/">Go to Beta</a></p>
+</main>
+</body>
+</html>

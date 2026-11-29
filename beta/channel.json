@@ -1,5 +1,42 @@
 {
   "statement": "chorigen-hub-channel/1",
   "channel": "beta",
-  "build": null
+  "build": {
+    "version": "0.10.0-beta.2",
+    "publishedAt": "2026-11-29T23:18:11Z",
+    "environment": "test",
+    "line": "main",
+    "commit": "7e95826886023d7b28fb2f3da7611acf663d4629",
+    "promotedAt": null,
+    "installers": [
+      {
+        "platform": "windows",
+        "name": "chorigen-desktop-hub-0.10.0-beta.2-setup.exe",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.2/chorigen-desktop-hub-0.10.0-beta.2-setup.exe",
+        "size": 108677463,
+        "sha256": "6a039cc7803425f391f612577df339d4103fc0e86e06d36b69bc6044829a8bfe"
+      },
+      {
+        "platform": "linux-appimage",
+        "name": "chorigen-desktop-hub-0.10.0-beta.2.AppImage",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.2/chorigen-desktop-hub-0.10.0-beta.2.AppImage",
+        "size": 140078070,
+        "sha256": "19cf1c89c0b46c248ba3da39943384e0ba17578ef0086379d607265cd7926d8d"
+      },
+      {
+        "platform": "linux-deb",
+        "name": "chorigen-desktop-hub_0.10.0-beta.2_amd64.deb",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.2/chorigen-desktop-hub_0.10.0-beta.2_amd64.deb",
+        "size": 107984188,
+        "sha256": "4a48a65c3d719eba7bc956915c9d220f6277ee918152d1fdc2aede4bc88ca9fc"
+      },
+      {
+        "platform": "macos-dmg",
+        "name": "chorigen-desktop-hub-0.10.0-beta.2.dmg",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.2/chorigen-desktop-hub-0.10.0-beta.2.dmg",
+        "size": 227132217,
+        "sha256": "0ac33752cd422ca333671987b717ce248970ba4d6706718fc765cf4aa1e9fa98"
+      }
+    ]
+  }
 }

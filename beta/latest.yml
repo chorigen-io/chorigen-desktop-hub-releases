@@ -1,8 +1,8 @@
-version: 0.10.0-beta.6
+version: 0.10.0-beta.7
 files:
-  - url: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.6/chorigen-desktop-hub-0.10.0-beta.6-setup.exe
-    sha512: TpSXifUTOHGSFFg+C9gE1T3SLl0aGN26kDOxzTs0Hj/MzTx5ct4/XHJg4wXcf8vYURHBfximzynnzTh2wFLqrw==
-    size: 108758960
-path: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.6/chorigen-desktop-hub-0.10.0-beta.6-setup.exe
-sha512: TpSXifUTOHGSFFg+C9gE1T3SLl0aGN26kDOxzTs0Hj/MzTx5ct4/XHJg4wXcf8vYURHBfximzynnzTh2wFLqrw==
-releaseDate: '2026-12-15T10:24:13.552Z'
+  - url: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.7/chorigen-desktop-hub-0.10.0-beta.7-setup.exe
+    sha512: Kv571uUDN4PnQpmsLxKKYmnKL+is/Rzeot45OQ0o3PmUha6R5xLqlfovuo70CiSPyotd8yhbGhh3onPJCcsgGQ==
+    size: 108761128
+path: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.7/chorigen-desktop-hub-0.10.0-beta.7-setup.exe
+sha512: Kv571uUDN4PnQpmsLxKKYmnKL+is/Rzeot45OQ0o3PmUha6R5xLqlfovuo70CiSPyotd8yhbGhh3onPJCcsgGQ==
+releaseDate: '2026-12-15T13:36:16.998Z'

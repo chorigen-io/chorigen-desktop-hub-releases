@@ -2,33 +2,33 @@
   "statement": "chorigen-hub-channel/1",
   "channel": "beta",
   "build": {
-    "version": "0.10.0-beta.5",
-    "publishedAt": "2026-12-14T22:24:03Z",
+    "version": "0.10.0-beta.6",
+    "publishedAt": "2026-12-15T10:26:50Z",
     "environment": "test",
     "line": "main",
-    "commit": "c378c9467dff6c34fdbebc84d41346c2dc9bbd67",
+    "commit": "58e8a8501b7fee9bbfb33288e3479db4327f442a",
     "promotedAt": null,
     "installers": [
       {
         "platform": "windows",
-        "name": "chorigen-desktop-hub-0.10.0-beta.5-setup.exe",
-        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.5/chorigen-desktop-hub-0.10.0-beta.5-setup.exe",
-        "size": 108760000,
-        "sha256": "8488699d852db9303d5813afd586bc0c89b71245a48f97255995dafec2469ab7"
+        "name": "chorigen-desktop-hub-0.10.0-beta.6-setup.exe",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.6/chorigen-desktop-hub-0.10.0-beta.6-setup.exe",
+        "size": 108758960,
+        "sha256": "a6dc622de4b5e10fd5fa884a898e2e9fa92b13700133769c2e2a3ded6b910fc5"
       },
       {
         "platform": "linux-appimage",
-        "name": "chorigen-desktop-hub-0.10.0-beta.5.AppImage",
-        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.5/chorigen-desktop-hub-0.10.0-beta.5.AppImage",
-        "size": 140135337,
-        "sha256": "3c7671629984f7785fe1138f6dd2d19d0e6ddfbcb005c2b3046c4d905f19c714"
+        "name": "chorigen-desktop-hub-0.10.0-beta.6.AppImage",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.6/chorigen-desktop-hub-0.10.0-beta.6.AppImage",
+        "size": 140135474,
+        "sha256": "a3795b653219dccd43eeff66d342370d4e7646cdbb5ff063715d28be9c4e171d"
       },
       {
         "platform": "linux-deb",
-        "name": "chorigen-desktop-hub_0.10.0-beta.5_amd64.deb",
-        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.5/chorigen-desktop-hub_0.10.0-beta.5_amd64.deb",
-        "size": 108038368,
-        "sha256": "ca39730691a3339de52e907fb51a530d238e84ae3282a5d788a76b18358da02f"
+        "name": "chorigen-desktop-hub_0.10.0-beta.6_amd64.deb",
+        "url": "https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.6/chorigen-desktop-hub_0.10.0-beta.6_amd64.deb",
+        "size": 108039100,
+        "sha256": "963189728a528f64efa1e23fea5b59f328ef18485d6e6b01eb9b486c3c22bef1"
       }
     ],
     "publisher": "FormLang LLC"

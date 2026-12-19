@@ -1,12 +1,12 @@
-version: 0.10.0-beta.8
+version: 0.10.0-beta.9
 files:
-  - url: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.8/chorigen-desktop-hub-0.10.0-beta.8.AppImage
-    sha512: BdoO9961W2ZN26zRH37XH+cFFatmt90ZelL+64XnQzQMtDNEuOvvFwlHjz1BO7nypxeUeeTC8jCuvUOvQ1WNEw==
-    size: 140135501
-    blockMapSize: 146529
-  - url: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.8/chorigen-desktop-hub_0.10.0-beta.8_amd64.deb
-    sha512: 764ZjW3CL/gsii0r/h63Be/l9lTtLz3Ti3iJM5aTGVdWjaB3mZRsfL0HcyJrw1l9pNBZ3YwBkWNt3IoyyrPqqQ==
-    size: 108041108
-path: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.8/chorigen-desktop-hub-0.10.0-beta.8.AppImage
-sha512: BdoO9961W2ZN26zRH37XH+cFFatmt90ZelL+64XnQzQMtDNEuOvvFwlHjz1BO7nypxeUeeTC8jCuvUOvQ1WNEw==
-releaseDate: '2026-12-17T09:28:17.759Z'
+  - url: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.9/chorigen-desktop-hub-0.10.0-beta.9.AppImage
+    sha512: V/Oktw2/1A4FBZj6RgM1mTiirCuJUwBGOUP+WyGuvLCRtLj0mIpXeN3Uh/z49p9mPYpafSuk2L+Wvn/U6BduPg==
+    size: 140143664
+    blockMapSize: 146500
+  - url: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.9/chorigen-desktop-hub_0.10.0-beta.9_amd64.deb
+    sha512: h7vhSBM4Bpc8Q6oNJfdhoRaf6q7JDCW+/CkoFuJjEKsde0iBMtoZafZ45xCBLMxH8DEfJJRWMS72tjFsH+DYtQ==
+    size: 108372664
+path: https://github.com/chorigen-io/chorigen-desktop-hub-releases/releases/download/v0.10.0-beta.9/chorigen-desktop-hub-0.10.0-beta.9.AppImage
+sha512: V/Oktw2/1A4FBZj6RgM1mTiirCuJUwBGOUP+WyGuvLCRtLj0mIpXeN3Uh/z49p9mPYpafSuk2L+Wvn/U6BduPg==
+releaseDate: '2026-12-19T17:30:29.671Z'
